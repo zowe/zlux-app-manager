@@ -1,6 +1,10 @@
 # Zlux App Manager Changelog
 
 All notable changes to the Zlux App Manager will be documented in this file.
+
+## `3.7.0`
+- Security: Hardened request validation in the iframe plugin bridge (IFramePluginComponent). ([#740](https://github.com/zowe/zlux-app-manager/pull/740))
+
 ## `3.6.0`
 - Security: Removed web-browser-app (org.zowe.zlux.ng2desktop.webbrowser) to address vulnerability in its proxy service. ([#722](https://github.com/zowe/zlux-app-manager/pull/722))
 - Security: Validated postMessage sender identity and origin in the iframe plugin bridge (IFramePluginComponent) to prevent an arbitrary cross-origin window from invoking ZoweZLUX APIs. ([#727](https://github.com/zowe/zlux-app-manager/pull/727))
